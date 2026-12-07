@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopZone | Home</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="index.html">shop<span>zone</span></a>
+  <form class="search" onsubmit="event.preventDefault(); location.href='products.html?q='+encodeURIComponent(this.q.value)">
+    <input name="q" placeholder="Search ShopZone products..." aria-label="Search products"><button>Search</button>
+  </form>
+  <nav><a href="index.html">Home</a><a href="products.html">Shop</a><a href="cart.html">Cart <b id="cartCount">0</b></a><a href="login.html">Sign in</a></nav>
+</header>
+<div class="subnav"><a href="products.html">All Categories</a><a href="products.html?category=Electronics">Electronics</a><a href="products.html?category=Fashion">Fashion</a><a href="products.html?category=Home">Home & Kitchen</a><span>Great deals every day</span></div>
+<main>
+  <section class="hero">
+    <div><p class="eyebrow">WELCOME TO SHOPZONE</p><h1>Everything you need.<br><span>All in one place.</span></h1><p>Discover everyday essentials, smart gadgets and more at great prices.</p><a class="btn" href="products.html">Shop now</a></div>
+    <div class="hero-art"><div class="art-circle">🛍️</div><div class="floating-card">✨ Today's top deals</div></div>
+  </section>
+  <section class="section"><div class="section-head"><div><p class="eyebrow">EXPLORE</p><h2>Shop by category</h2></div><a href="products.html">View all →</a></div>
+    <div class="category-grid">
+      <a class="category-card" href="products.html?category=Electronics"><span>🎧</span><b>Electronics</b><small>Gadgets & devices</small></a>
+      <a class="category-card" href="products.html?category=Fashion"><span>👟</span><b>Fashion</b><small>Style for everyone</small></a>
+      <a class="category-card" href="products.html?category=Home"><span>🏡</span><b>Home & Kitchen</b><small>Make life easier</small></a>
+      <a class="category-card" href="products.html?category=Books"><span>📚</span><b>Books</b><small>Read and learn</small></a>
+    </div>
+  </section>
+  <section class="section"><div class="section-head"><div><p class="eyebrow">HANDPICKED FOR YOU</p><h2>Popular products</h2></div><a href="products.html">See all products →</a></div><div id="homeProducts" class="product-grid"></div></section>
+  <section class="promo"><div><p class="eyebrow">SHOP SMARTER</p><h2>Good products.<br>Great everyday value.</h2><p>Browse our collection and find something you love.</p></div><a class="btn btn-light" href="products.html">Explore collection</a></section>
+</main>
+<footer>© 2026 ShopZone · Student HTML project · Demo store only</footer>
+<script src="script.js"></script></body></html>
